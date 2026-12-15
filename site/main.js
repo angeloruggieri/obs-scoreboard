@@ -210,7 +210,7 @@
     render();
 
     if (!window.fetch) return;
-    fetch("https://api.github.com/repos/angeloruggieridj/obs-scoreboard/releases/latest", { headers: { Accept: "application/vnd.github+json" } })
+    fetch("https://api.github.com/repos/angeloruggieri/obs-scoreboard/releases/latest", { headers: { Accept: "application/vnd.github+json" } })
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (rel) {
         if (!rel || !rel.assets) return;
