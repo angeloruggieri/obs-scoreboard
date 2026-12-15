@@ -2,7 +2,7 @@
   "Name": "ScoreBoard Control",
   "Version": "0.1.0.0",
   "Author": "Angelo Ruggieri",
-  "URL": "https://github.com/angeloruggieridj/obs-scoreboard",
+  "URL": "https://github.com/angeloruggieri/obs-scoreboard",
   "Actions": [
     {
       "UUID": "com.angeloruggieri.obs-scoreboard.display",

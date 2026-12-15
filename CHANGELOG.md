@@ -7,6 +7,10 @@ this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Unreleased]
 
+### Changed
+
+- **New GitHub address.** The project moved to <https://github.com/angeloruggieri/obs-scoreboard> and the website to <https://angeloruggieri.github.io/obs-scoreboard/>. The update check, the installer, the Stream Deck plugin and the Companion module now point there.
+
 ## [1.2.0] - 2026-12-03
 
 Stream Deck keys you set up yourself, with live values, and the option to pick the match up where OBS left it.
@@ -19,7 +23,7 @@ Stream Deck keys you set up yourself, with live values, and the option to pick t
 - **`{TOKEN}` placeholders** in the key text (`{CLOCK}`, `{HOME_SCORE}`, `{AWAY_PENALTY1_TIME}`, ...), with an *Insert value* menu and a live preview; a `+1 HOME GOAL` key is a Counter with team home, stat score, delta +1.
 - A key that ends the match needs a second press within 3 seconds; with OBS not connected every key goes blank instead of showing a wrong value.
 - **Marketplace readiness**: store-ready manifest, icons and localization, `streamdeck validate` in CI, and the `.streamDeckPlugin` attached to each release with its SHA-256. The plugin version comes from the release tag. See [streamdeck/README.md](streamdeck/README.md).
-- **Project website** at <https://angeloruggieridj.github.io/obs-scoreboard/> (English and Italian), published from `site/`.
+- **Project website** at <https://angeloruggieri.github.io/obs-scoreboard/> (English and Italian), published from `site/`.
 
 ### Fixed
 

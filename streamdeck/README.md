@@ -18,7 +18,7 @@ by the OBS plugin); it never uses a second, private protocol. The wire protocol 
 ## Install
 
 Download `obs-scoreboard-<version>-streamdeck.streamDeckPlugin` from the
-[latest release](https://github.com/angeloruggieridj/obs-scoreboard/releases/latest) and double-click it:
+[latest release](https://github.com/angeloruggieri/obs-scoreboard/releases/latest) and double-click it:
 Stream Deck installs it and the **ScoreBoard Control** category appears in the action list. The SHA-256
 of the file is in the release notes.
 

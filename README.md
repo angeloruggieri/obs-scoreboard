@@ -5,18 +5,18 @@
 **Scoreboard for OBS Studio that writes straight into your Text sources, the moment a value changes.**
 **Tabellone per OBS Studio che scrive direttamente nelle tue sorgenti Text, nel momento in cui un valore cambia.**
 
-[Website](https://angeloruggieridj.github.io/obs-scoreboard/) · [English](#english) · [Italiano](#italiano)
+[Website](https://angeloruggieri.github.io/obs-scoreboard/) · [English](#english) · [Italiano](#italiano)
 
-[![Latest release](https://img.shields.io/github/v/release/angeloruggieridj/obs-scoreboard?include_prereleases&sort=semver&label=release)](https://github.com/angeloruggieridj/obs-scoreboard/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/angeloruggieridj/obs-scoreboard/total?label=downloads)](https://github.com/angeloruggieridj/obs-scoreboard/releases)
+[![Latest release](https://img.shields.io/github/v/release/angeloruggieri/obs-scoreboard?include_prereleases&sort=semver&label=release)](https://github.com/angeloruggieri/obs-scoreboard/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/angeloruggieri/obs-scoreboard/total?label=downloads)](https://github.com/angeloruggieri/obs-scoreboard/releases)
 [![License: GPL v2+](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](LICENSE)
 ![OBS Studio](https://img.shields.io/badge/OBS%20Studio-30.0%2B-302e31?logo=obsstudio)
 ![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
 
-[![Build](https://github.com/angeloruggieridj/obs-scoreboard/actions/workflows/push.yaml/badge.svg)](https://github.com/angeloruggieridj/obs-scoreboard/actions/workflows/push.yaml)
-[![Core tests](https://github.com/angeloruggieridj/obs-scoreboard/actions/workflows/core-tests.yaml/badge.svg)](https://github.com/angeloruggieridj/obs-scoreboard/actions/workflows/core-tests.yaml)
-[![Selftest](https://github.com/angeloruggieridj/obs-scoreboard/actions/workflows/selftest.yaml/badge.svg)](https://github.com/angeloruggieridj/obs-scoreboard/actions/workflows/selftest.yaml)
-[![Integrations](https://github.com/angeloruggieridj/obs-scoreboard/actions/workflows/integrations.yaml/badge.svg)](https://github.com/angeloruggieridj/obs-scoreboard/actions/workflows/integrations.yaml)
+[![Build](https://github.com/angeloruggieri/obs-scoreboard/actions/workflows/push.yaml/badge.svg)](https://github.com/angeloruggieri/obs-scoreboard/actions/workflows/push.yaml)
+[![Core tests](https://github.com/angeloruggieri/obs-scoreboard/actions/workflows/core-tests.yaml/badge.svg)](https://github.com/angeloruggieri/obs-scoreboard/actions/workflows/core-tests.yaml)
+[![Selftest](https://github.com/angeloruggieri/obs-scoreboard/actions/workflows/selftest.yaml/badge.svg)](https://github.com/angeloruggieri/obs-scoreboard/actions/workflows/selftest.yaml)
+[![Integrations](https://github.com/angeloruggieri/obs-scoreboard/actions/workflows/integrations.yaml/badge.svg)](https://github.com/angeloruggieri/obs-scoreboard/actions/workflows/integrations.yaml)
 
 <table>
   <tr>
@@ -76,7 +76,7 @@ so every change shows on the next frame. Your font, colors and position stay you
 ### Install
 
 Requires **OBS Studio 30.0+** (tested versions: [obs-compat.json](obs-compat.json)). Get the package from the
-[releases page](https://github.com/angeloruggieridj/obs-scoreboard/releases):
+[releases page](https://github.com/angeloruggieri/obs-scoreboard/releases):
 
 | System | Package |
 |---|---|
@@ -85,7 +85,7 @@ Requires **OBS Studio 30.0+** (tested versions: [obs-compat.json](obs-compat.jso
 | Linux (Ubuntu 24.04) | `.deb` |
 
 Close OBS, install, enable **Docks → ScoreBoard**; the first launch asks for your sport. Releases include SHA-256
-checksums and a build attestation: `gh attestation verify <file> --repo angeloruggieridj/obs-scoreboard`.
+checksums and a build attestation: `gh attestation verify <file> --repo angeloruggieri/obs-scoreboard`.
 
 ### Getting started
 
@@ -145,7 +145,7 @@ ctest --test-dir build_tests -C Debug --output-on-failure
 cmake --preset windows-x64 && cmake --build --preset windows-x64             # plugin (also: macos, ubuntu-x86_64)
 ```
 
-[CHANGELOG](CHANGELOG.md) · [Issues](https://github.com/angeloruggieridj/obs-scoreboard/issues) · [Security](SECURITY.md)
+[CHANGELOG](CHANGELOG.md) · [Issues](https://github.com/angeloruggieri/obs-scoreboard/issues) · [Security](SECURITY.md)
 
 ### License
 
@@ -201,7 +201,7 @@ della sorgente tramite le API di OBS, così ogni cambio compare al fotogramma su
 ### Installazione
 
 Richiede **OBS Studio 30.0+** (versioni provate: [obs-compat.json](obs-compat.json)). Scarica il pacchetto dalla
-[pagina delle release](https://github.com/angeloruggieridj/obs-scoreboard/releases):
+[pagina delle release](https://github.com/angeloruggieri/obs-scoreboard/releases):
 
 | Sistema | Pacchetto |
 |---|---|
@@ -210,7 +210,7 @@ Richiede **OBS Studio 30.0+** (versioni provate: [obs-compat.json](obs-compat.js
 | Linux (Ubuntu 24.04) | `.deb` |
 
 Chiudi OBS, installa e attiva **Pannelli → ScoreBoard**; al primo avvio sceglierai lo sport. Le release includono i checksum
-SHA-256 e un'attestazione della build: `gh attestation verify <file> --repo angeloruggieridj/obs-scoreboard`.
+SHA-256 e un'attestazione della build: `gh attestation verify <file> --repo angeloruggieri/obs-scoreboard`.
 
 ### Primi passi
 
@@ -270,7 +270,7 @@ ctest --test-dir build_tests -C Debug --output-on-failure
 cmake --preset windows-x64 && cmake --build --preset windows-x64             # plugin (anche: macos, ubuntu-x86_64)
 ```
 
-[CHANGELOG](CHANGELOG.md) · [Issue](https://github.com/angeloruggieridj/obs-scoreboard/issues) · [Sicurezza](SECURITY.md)
+[CHANGELOG](CHANGELOG.md) · [Issue](https://github.com/angeloruggieri/obs-scoreboard/issues) · [Sicurezza](SECURITY.md)
 
 ### Licenza
 
