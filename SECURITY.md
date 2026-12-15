@@ -7,7 +7,7 @@ Only the latest release receives fixes.
 ## Reporting a vulnerability
 
 Please do **not** open a public issue for a security problem. Use GitHub's private reporting:
-**Security → Report a vulnerability** on <https://github.com/angeloruggieridj/obs-scoreboard/security/advisories/new>.
+**Security → Report a vulnerability** on <https://github.com/angeloruggieri/obs-scoreboard/security/advisories/new>.
 
 Include the plugin version, your OBS Studio version and system, and the steps to reproduce. You can expect an
 answer within a few days.
@@ -21,4 +21,4 @@ answer within a few days.
   governed by the obs-websocket server settings and password.
 
 Release packages are not code-signed; verify them with the SHA-256 checksums and the build provenance attestation
-(`gh attestation verify <file> --repo angeloruggieridj/obs-scoreboard`).
+(`gh attestation verify <file> --repo angeloruggieri/obs-scoreboard`).

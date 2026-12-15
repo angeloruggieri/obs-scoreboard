@@ -32,7 +32,7 @@ water polo and more.
 - **obs-websocket** enabled in OBS (Tools, WebSocket Server Settings); enter its host, port and password in
   the plugin's Connection section.
 
-**Setup help link:** https://github.com/angeloruggieridj/obs-scoreboard/blob/main/docs/remote-control.md
+**Setup help link:** https://github.com/angeloruggieri/obs-scoreboard/blob/main/docs/remote-control.md
 
 ## Italiano
 
@@ -63,7 +63,7 @@ lacrosse, rugby, pallamano, pallanuoto e altri sport.
 - **obs-websocket** attivo in OBS (Strumenti, Impostazioni server WebSocket); inserisci host, porta e password
   nella sezione Connection del plugin.
 
-**Link di aiuto all'installazione:** https://github.com/angeloruggieridj/obs-scoreboard/blob/main/docs/remote-control.md
+**Link di aiuto all'installazione:** https://github.com/angeloruggieri/obs-scoreboard/blob/main/docs/remote-control.md
 
 ## Owner's checklist (not doable from the repository)
 

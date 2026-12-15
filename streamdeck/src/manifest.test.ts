@@ -177,7 +177,7 @@ describe("manifest.json", () => {
       expect(manifest.Name).toBe("ScoreBoard Control");
       expect(manifest.Author).toBe("Angelo Ruggieri");
       expect(manifest.Category).toBe("ScoreBoard Control");
-      expect(manifest.URL).toBe("https://github.com/angeloruggieridj/obs-scoreboard");
+      expect(manifest.URL).toBe("https://github.com/angeloruggieri/obs-scoreboard");
       expect(manifest.Description).toBeTruthy();
       expect(manifest.UUID).toBe("com.angeloruggieri.obs-scoreboard");
     });

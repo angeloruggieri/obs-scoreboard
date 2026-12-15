@@ -14,7 +14,7 @@
 namespace {
 
 constexpr const char* kReleasesUrl =
-    "https://api.github.com/repos/angeloruggieridj/obs-scoreboard/releases?per_page=30";
+    "https://api.github.com/repos/angeloruggieri/obs-scoreboard/releases?per_page=30";
 constexpr long kConnectTimeoutSec = 10;
 constexpr long kTimeoutSec = 20;
 // A list of 30 releases is far below this; anything bigger is not what we asked for.
